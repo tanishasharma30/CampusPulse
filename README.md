@@ -55,3 +55,11 @@ CampusPulse/
 **CampusPulse – Placement Analytics Dashboard** | PHP, MySQL, JavaScript, Chart.js
 - Developed a placement analytics dashboard to track student placement rates, department-wise outcomes and company-wise recruitment trends.
 - Integrated interactive Chart.js visualizations and MySQL-backed placement records to support searchable reporting and data-driven insights.
+
+## Screenshots
+
+### Placement Overview
+![CampusPulse Dashboard](screenshots/dashboard.png)
+
+### Placement Records
+![Placement Records](screenshots/placement-records.png)
